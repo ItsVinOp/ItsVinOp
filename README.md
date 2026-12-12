@@ -6,7 +6,7 @@
 
 **Reliable automation. Connected systems. Scalable operations.**
 
-I build AI-enabled software and automation systems that help businesses eliminate manual work, connect fragmented applications and operate more reliably.
+I design and build AI-enabled software, enterprise integrations and automation systems — from workflow architecture and custom backend services to cloud deployment and operational monitoring.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinayakshirke/)
 [![GitHub](https://img.shields.io/badge/GitHub-Explore_my_work-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/ItsVinOp?tab=repositories)
@@ -24,11 +24,13 @@ I build AI-enabled software and automation systems that help businesses eliminat
 | Enterprise integrations | REST APIs, webhooks, OAuth2, custom middleware and legacy system connectivity |
 | CRM & data engineering | Data synchronization, deduplication, lead routing and structured data processing |
 | Backend & full-stack development | Python services, web applications and operational dashboards |
+| Cloud & DevOps | Containerized deployments, AWS infrastructure, CI/CD and infrastructure automation |
+| Real-time AI & connected systems | Conversational voice assistants, industrial data pipelines and real-time applications |
 | Automation reliability | Validation, retry strategies, execution logging, monitoring and failure recovery |
 
 ## Selected engineering experience
 
-The examples below describe anonymized systems I have worked on, rather than publicly released client source code.
+The examples below summarize selected client engagements and engineering projects. Client identities and proprietary implementation details are omitted; these are experience summaries, not links to released source code.
 
 ### 01 · Automated inspection and reporting
 
@@ -46,13 +48,31 @@ Designed a scheduled Make.com workflow to identify approaching certificate expir
 
 Developed Python middleware to bridge modern automation workflows with a legacy system requiring structured XML payloads and custom authentication.
 
-**Engineering focus:** JSON-to-XML transformation, API interoperability, authentication and traceability.
+**Engineering focus:** JSON-to-ACORD XML transformation, API interoperability, authentication, SQLite persistence, AWS EC2 deployment, Gunicorn and traceability.
 
 ### 04 · CRM ingestion and synchronization
 
 Implemented a Zoho CRM integration pipeline for ingesting records from external sources, transforming payloads, preventing duplicate creation and tracking API execution.
 
 **Engineering focus:** OAuth2, idempotency, data mapping and audit logging.
+
+### 05 · Real-time AI voice assistant
+
+Built a multi-user conversational voice assistant using OpenAI and LiveKit, with a Flask backend, React interface and SQLite-backed user context. Designed token management and CORS configuration for frontend-to-backend communication.
+
+**Engineering focus:** real-time audio, LLM integration, personalized context and backend authentication.
+
+### 06 · Industrial IoT system deployment
+
+Deployed a containerized industrial IoT control system on AWS EC2, automated data pipelines and monitoring tasks, and configured remote connectivity and Linux service management.
+
+**Engineering focus:** Docker, Linux, AWS, scheduled tasks and systemd.
+
+### 07 · Kubernetes and CI/CD engineering
+
+Built an end-to-end deployment project using AWS EKS, Docker and Jenkins, with Prometheus and Grafana for monitoring. Also developed configuration automation using Ansible.
+
+**Engineering focus:** container orchestration, automated build and deployment, infrastructure provisioning and observability.
 
 ## Engineering approach
 
@@ -71,30 +91,27 @@ I aim to design systems around reliability, security, observability and maintain
 
 ## Technology ecosystem
 
-**Automation & AI**
-
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Make](https://img.shields.io/badge/Make.com-6D00CC?style=flat-square)
-![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=flat-square&logo=zapier&logoColor=white)
-![AI](https://img.shields.io/badge/LLM_APIs_and_MCP-334155?style=flat-square)
-
-**Software & integration**
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![REST](https://img.shields.io/badge/REST_APIs-334155?style=flat-square)
-![OAuth2](https://img.shields.io/badge/OAuth2-334155?style=flat-square)
-![Webhooks](https://img.shields.io/badge/Webhooks-334155?style=flat-square)
-
-**Applications, data & infrastructure**
-
-![Zoho](https://img.shields.io/badge/Zoho_CRM-D62828?style=flat-square)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+
+| Domain | Tools and technologies |
+| :--- | :--- |
+| AI & orchestration | OpenAI APIs, LiveKit, LLM APIs, MCP, n8n, Make.com, Zapier |
+| Backend & integration | Python, Flask, Node.js, Express, REST APIs, OAuth2, webhooks, JSON, XML, Gunicorn |
+| Frontend & applications | JavaScript, React, Next.js, Vue.js, Socket.IO |
+| Data & business systems | Zoho CRM, PostgreSQL, MySQL, SQLite, MongoDB, Redis, Google Workspace |
+| Cloud & infrastructure | AWS (EC2, EKS, S3, IAM, VPC), Linux, Docker, Kubernetes, Terraform, Ansible |
+| CI/CD & operations | Jenkins, GitHub Actions, Git, shell scripting, NGINX, cron, systemd |
+| Monitoring & testing | Prometheus, Grafana, structured logging, Postman, Trivy |
+
+## Education
+
+- MBA — Artificial Intelligence & Machine Learning, Dr. D Y Patil Vidyapeeth
+- BE — Computer Science, Vishwaniketan Institute of Management, Entrepreneurship and Engineering Technology
 
 ## Let's connect
 
